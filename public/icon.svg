@@ -1,0 +1,24 @@
+<svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="pl-icon-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="50%" stop-color="#0ea5e9"/>
+      <stop offset="100%" stop-color="#0284c7"/>
+    </linearGradient>
+    <linearGradient id="pl-icon-dot" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#34d399"/>
+      <stop offset="100%" stop-color="#38bdf8"/>
+    </linearGradient>
+  </defs>
+  <!-- Background Capsule -->
+  <rect width="32" height="32" rx="9" fill="#0c131d"/>
+  <rect x="0.75" y="0.75" width="30.5" height="30.5" rx="8.25" stroke="#38bdf8" stroke-width="1.5" stroke-opacity="0.4"/>
+  
+  <!-- Stylized P mark -->
+  <path d="M9 10C9 9.44772 9.44772 9 10 9H16.5C19.5376 9 22 11.4624 22 14.5C22 17.5376 19.5376 20 16.5 20H12.5V23C12.5 23.5523 12.0523 24 11.5 24H10C9.44772 24 9 23.5523 9 23V10Z" fill="url(#pl-icon-grad)"/>
+  <path d="M12.5 12V17H16.2C17.5807 17 18.7 15.8807 18.7 14.5C18.7 13.1193 17.5807 12 16.2 12H12.5Z" fill="#0c131d"/>
+
+  <!-- Glowing Active Dot -->
+  <circle cx="22.5" cy="22.5" r="3" fill="url(#pl-icon-dot)"/>
+  <circle cx="22.5" cy="22.5" r="4.5" stroke="#38bdf8" stroke-width="1" stroke-opacity="0.5"/>
+</svg>
